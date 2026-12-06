@@ -1,0 +1,29 @@
+
+# Secrets - NEVER upload
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded resumes
+backend/uploads/
+
+# Node packages
+node_modules/
+**/node_modules/
+
+# Build files
+dist/
+build/
+.vercel/
+*.log
